@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP PAGE 1</title>
+<link rel="icon" type="image/png" href="assets/icons/fa545a8df0cb92502e77c02059a667a8-removebg-preview.png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== Body Dark/Light ===== */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      transition: background 0.5s, color 0.5s;
+      background: #f5f5f5;
+      color: #111;
+    }
+
+    body.dark {
+      background: #121212;
+      color: #fff;
+    }
+
+    /* ===== Navbar ===== */
+    .navbar {
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.6);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: background 0.4s ease, color 0.4s ease;
+  z-index: 1000;
+}
+
+body.dark .navbar {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+}
+
+.navbar-brand {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #000;
+  transition: color 0.3s, text-shadow 0.3s;
+  text-transform: uppercase;
+  text-shadow: 0 1px 5px rgba(0,0,0,0.15);
+}
+
+.navbar-brand i {
+  color: #d4af37 !important;
+  font-size: 28px;
+}
+
+/* ------------------------------ */
+/*      FIX: BRAND TEXT COLORS    */
+/* ------------------------------ */
+
+/* DAY THEME: Text black */
+body:not(.dark) .navbar-brand .brand-text {
+  color: #000 !important;
+}
+
+/* DARK THEME: Text white */
+body.dark .navbar-brand .brand-text {
+  color: #fff !important;
+}
+
+/* ------------------------------ */
+
+body.dark .navbar-brand {
+  text-shadow: 0 1px 8px rgba(212,175,55,0.4);
+}
+
+.navbar-brand span {
+  color: #d4af37;
+}
+
+.nav-link {
+  position: relative;
+  display: inline-block;
+  font-weight: 500;
+  color: #000 !important;
+  padding: 12px 18px 8px 18px;
+  transition: all 0.3s ease;
+}
+
+body.dark .nav-link {
+  color: #fff !important;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #d4af37;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 18px;
+}
+
+.navbar-icons i {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.navbar-icons i:hover {
+  color: #d4af37;
+}
+
+.theme-toggle {
+  border: none;
+  background: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: inherit;
+  transition: transform 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: rotate(25deg);
+}
+
+
+    /* ===== Banner ===== */
+    .page-banner-section {
+      height: 300px;
+      margin-top: 70px;
+      overflow: hidden;
+      position: relative;
+      background: #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.5s;
+    }
+
+    body.dark .page-banner-section {
+      background: #1e1e1e;
+    }
+
+    .page-banner-section .banner-text-content {
+      text-align: center;
+    }
+
+    .page-title {
+      font-family: "Cinzel Decorative", cursive;
+      font-weight: 700;
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    body.dark .page-title {
+      color: #fff;
+    }
+
+    .breadcrumb-text {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    body.dark .breadcrumb-text {
+      color: #aaa;
+    }
+
+    .breadcrumb-text a {
+      color: #555;
+      text-decoration: none;
+    }
+
+    body.dark .breadcrumb-text a {
+      color: #aaa;
+    }
+
+    .breadcrumb-text a:hover {
+      color: #d4af37;
+    }
+
+    .breadcrumb-text i {
+      font-size: 0.7rem;
+      margin: 0 5px;
+      color: #888;
+    }
+
+    body.dark .breadcrumb-text i {
+      color: #777;
+    }
+
+    .page-banner-section {
+  height: 300px;
+  margin-top: 80px;
+  overflow: hidden;
+  position: relative;
+}
+
+.banner-image-wrap {
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.banner-image {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.6s ease, filter 0.5s;
+}
+
+.page-banner-section:hover .banner-image {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .page-banner-section {
+    text-align: center;
+    height: 180px;
+  }
+  .banner-image-wrap {
+    display: none; /* hide image on small screens */
+  }
+}
+/* /* products  */
+ body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    body.dark {
+      background: #121212;
+      color: #fff;
+    }
+
+    .container-flex {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+      flex-wrap: wrap;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      flex-shrink: 0;
+    }
+
+    .sidebar h2, .sidebar h3 {
+      margin-bottom: 10px;
+    }
+
+    .sidebar input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+    }
+
+    .brand-list a {
+      display: block;
+      padding: 5px 0;
+      text-decoration: none;
+      color: inherit;
+      transition: 0.3s;
+    }
+    .brand-list a:hover {
+      color: #d4af37;
+      font-weight: bold;
+    }
+
+    .mega-sale img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .mega-tags span {
+      display: inline-block;
+      background: #f5f5f5;
+      color: #333;
+      border-radius: 15px;
+      padding: 5px 10px;
+      margin: 3px 3px 0 0;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    body.dark .mega-tags span {
+      background: #2c2c2c;
+      color: #fff;
+    }
+
+    .mega-tags span:hover {
+      background: #d4af37;
+      color: #fff;
+    }
+
+    /* Main content */
+    .main-content {
+      flex: 1;
+    }
+
+    .sort-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .sort-bar .select select {
+      padding: 6px;
+    }
+
+    /* Product grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+      gap: 20px;
+    }
+
+    @media (max-width: 992px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container-flex {
+        flex-direction: column;
+      }
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        width: 100%;
+        border-bottom: 1px solid #444;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+      }
+    }
+
+    /* Product card */
+    .product-card {
+      background: #fff;
+      color: #333;
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    body.dark .product-card {
+      background: #2c2c2c;
+      color: #fff;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .product-card .product-img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+      height: 180px;
+      transition: transform 0.5s ease;
+    }
+
+    .product-card:hover .product-img {
+      transform: scale(1.05);
+    }
+
+    /* Badges */
+    .product-card .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 4px 8px;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      color: #fff;
+      background: #333;
+      border-radius: 4px;
+    }
+
+    .product-card .badge.sale {
+      top: 35px;
+      background: #f14668;
+    }
+
+    /* Icons on hover */
+    .product-card .icons {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0);
+      display: flex;
+      gap: 10px;
+      opacity: 0;
+      transition: all 0.4s ease;
+      z-index: 3;
+    }
+
+    .product-card:hover .icons {
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 1;
+    }
+
+    .product-card .icons i {
+      background: rgba(255,255,255,0.9);
+      color: #333;
+      border-radius: 50%;
+      padding: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    body.dark .product-card .icons i {
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+    }
+
+    .product-card .icons i:hover {
+      transform: scale(1.2);
+      background: #d4af37;
+      color: #fff;
+    }
+
+    /* Shimmer effect */
+    .product-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent);
+      transform: skewX(-25deg);
+    }
+
+    .product-card:hover::after {
+      animation: shimmer 1.5s ease-out;
+    }
+
+    @keyframes shimmer {
+      0% { left: -100%; }
+      100% { left: 150%; }
+    }
+
+    .product-info {
+      padding: 10px;
+      text-align: center;
+    }
+
+    .product-info h6 {
+      margin: 5px 0;
+      font-size: 1rem;
+    }
+
+    .stars {
+      color: gold;
+      margin: 5px 0;
+    }
+
+    .price {
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .product-card .product-img {
+  width: 100%;          /* full card width */
+  height: 200px;        /* fixed height for all cards */
+  object-fit: cover;    /* scales & crops image to fill area */
+  display: block;
+  transition: transform 0.5s ease;
+  border-radius: 8px 8px 0 0; /* optional: round top corners */
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.05); /* slight zoom on hover */
+}
+
+
+    /* Pagination */
+   .pagination {
+  display: flex;
+  justify-content: center; /* center horizontally */
+  gap: 8px;               /* space between buttons */
+  margin: 30px 0 50px 0;  /* top and bottom spacing from cards */
+  flex-wrap: wrap;         /* wrap if many pages */
+  width: 100%;
+}
+
+.pagination a {
+  border: 1px solid #ccc;
+  background: #fff;
+  color: #333;
+  padding: 6px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination a:hover,
+.pagination a.active {
+  background: #d4af37;
+  color: #fff;
+  border-color: #d4af37;
+}
+
+body.dark .pagination a {
+  background: #2c2c2c;
+  color: #fff;
+  border-color: #444;
+}
+
+body.dark .pagination a:hover,
+body.dark .pagination a.active {
+  background: #d4af37;
+  color: #fff;
+  border-color: #d4af37;
+}
+
+
+
+    /* ===========newslet======== */
+
+    
+
+/* === Subscribe Section Background & Hover Shadow === */
+.subscribe-section {
+  background: #f8f9fa; /* light grey instead of pure white */
+  color: #000;
+  transition: all 0.3s ease;
+}
+
+.subscribe-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  max-width: 700px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 0 rgba(0,0,0,0); /* no shadow normally */
+}
+
+.subscribe-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* soft shadow on hover */
+}
+
+/* === Dark theme adjustment === */
+body.dark .subscribe-section {
+  background: #111; /* keep dark */
+}
+
+body.dark .subscribe-card:hover {
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.1); /* light shadow in dark mode */
+}
+
+
+/* footer */
+
+
+/* ==== FOOTER BASE ==== */
+.site-footer {
+  background: #111;
+  color: #ddd;
+  padding: 60px 40px 20px;
+  transition: all 0.3s ease;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+}
+
+.footer-column h3 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.footer-column p {
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin: 8px 0;
+}
+
+.footer-column ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #00aaff;
+  transform: translateX(3px);
+}
+
+/* ==== SOCIAL ICONS ==== */
+.social-icons a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  color: #fff;
+  margin-right: 8px;
+  transition: 0.3s ease;
+  font-size: 14px;
+}
+
+.social-icons a:hover {
+  transform: translateY(-5px);
+  color: #00aaff;
+  border-color: #00aaff;
+}
+
+/* ==== PAYMENT ICONS ==== */
+.payment-icons img {
+  height: 28px;
+  margin-right: 8px;
+  transition: transform 0.3s ease;
+}
+
+.payment-icons img:hover {
+  transform: translateY(-5px);
+}
+
+/* ==== FOOTER BOTTOM ==== */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  padding-top: 20px;
+  color: #aaa;
+}
+
+.footer-bottom a {
+  color: #00aaff;
+  text-decoration: none;
+}
+
+/* ==== DARK MODE ==== */
+body.dark .site-footer {
+  background: #0d1b2a;
+  color: #eee;
+}
+
+body.dark .footer-column h3,
+body.dark .footer-column a {
+  color: #fff;
+}
+
+body.dark .social-icons a {
+  border-color: #888;
+  color: #fff;
+}
+
+body.dark .social-icons a:hover {
+  border-color: #00bfff;
+  color: #00bfff;
+}
+
+
+
+/* ==== DARK THEME FOOTER FIX ==== */
+body.dark footer,
+body.dark .footer,
+body.dark .site-footer {
+  background-color: #2b2b2b !important; /* soft gray instead of blue */
+  color: #f5f5f5 !important;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Footer links in dark theme */
+body.dark footer a,
+body.dark .footer a,
+body.dark .site-footer a {
+  color: #d4af37 !important;
+  transition: color 0.3s ease;
+}
+
+body.dark footer a:hover,
+body.dark .footer a:hover,
+body.dark .site-footer a:hover {
+  color: #ffffff !important;
+}
+
+
+/* Make icon bigger */
+.subscribe-section .feature-icon {
+  font-size: 36px;          /* bigger icon */
+  transition: transform 0.3s, color 0.3s;
+  color: #000;              /* normal color */
+}
+
+body.dark .subscribe-section .feature-icon {
+  color: #fff;
+}
+
+/* Hover effect: lift up + color change */
+.subscribe-section .feature-icon:hover {
+  transform: translateY(-5px) scale(1.2);
+  color: #00aaff;           /* text and icon become blue */
+}
+/* Feature icon + text hover effect */
+.subscribe-section .feature-box {
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+.subscribe-section .feature-box:hover .feature-icon,
+.subscribe-section .feature-box:hover h5,
+.subscribe-section .feature-box:hover p {
+  transform: translateY(-5px); /* lift slightly */
+  color: #00aaff;              /* blue color */
+}
+
+.subscribe-section .feature-icon {
+  font-size: 36px; /* bigger icon */
+  transition: transform 0.3s, color 0.3s;
+}
+
+.subscribe-section h5,
+.subscribe-section p {
+  transition: color 0.3s, transform 0.3s;
+}
+
+body.dark .subscribe-section .feature-icon,
+body.dark .subscribe-section h5,
+body.dark .subscribe-section p {
+  color: #fff;
+}
+
+
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  padding: 0 50px 40px 50px; /* 50px left & right, 40px bottom */
+}
+
+
+body.dark {
+  background: #121212;
+  color: #fff;
+}
+
+
+
+@media (max-width: 1200px) {
+  .container-flex {
+    gap: 15px; /* smaller gap on medium screens */
+    padding: 15px;
+  }
+}
+
+
+/* Already partially responsive, let's make it smoother */
+@media (max-width: 992px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row on tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .product-grid {
+    grid-template-columns: 1fr; /* 1 per row on mobiles */
+    gap: 15px;
+  }
+
+  .container-flex {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .sidebar {
+    width: 100%;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 20px;
+  }
+}
+
+.pagination {
+  justify-content: center; /* center horizontally */
+  margin: 20px 0 40px 0;   /* spacing above and below */
+  flex-wrap: wrap;          /* wrap if too many pages */
+}
+
+.pagination a {
+  font-size: 0.9rem; /* smaller text on mobile */
+}
+
+@media (max-width: 576px) {
+  .pagination a {
+    padding: 5px 8px;
+    font-size: 0.8rem;
+  }
+}
+
+
+.page-banner-section .page-title {
+  font-size: 2rem;
+}
+
+@media (max-width: 768px) {
+  .page-banner-section {
+    height: auto;
+    text-align: center;
+    padding: 20px;
+  }
+  .page-banner-section .page-title {
+    font-size: 1.6rem;
+  }
+  .banner-text-content p {
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 768px) {
+  .sidebar input {
+    width: 100%;
+  }
+  .brand-list a {
+    font-size: 0.9rem;
+  }
+  .mega-tags span {
+    padding: 4px 8px;
+    font-size: 0.75rem;
+  }
+}
+/* ===== Responsive Fixes ===== */
+@media(max-width:1200px){
+  .container-flex { gap:15px; }
+}
+
+@media(max-width:992px){
+  .product-grid{ grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:768px){
+  .container-flex{ flex-direction:column; }
+  .sidebar{ width:100%; margin-bottom:20px; border-bottom:1px solid #444; padding-bottom:20px; }
+  .banner-image-wrap{ display:none; }
+  .page-banner-section{ height:auto; text-align:center; padding:20px; }
+  .page-title{ font-size:1.6rem; }
+  .banner-text-content p{ font-size:0.9rem; }
+}
+
+@media(max-width:576px){
+  .pagination a{ padding:5px 8px; font-size:0.8rem; }
+  .brand-list a{ font-size:0.9rem; }
+  .mega-tags span{ padding:4px 8px; font-size:0.75rem; }
+}
+
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+  /* Container becomes column */
+  .container-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* Navbar stays top */
+  nav {
+    order: 0;
+  }
+
+  /* Banner */
+  .banner {
+    order: 1;
+  }
+
+  /* Main products */
+  .main-content {
+    order: 2;
+    width: 100%;
+  }
+
+  /* Search bar moves below products */
+  .sidebar {
+    order: 3;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  /* Newsletter comes after search bar */
+  .subscribe-section {
+    order: 4;
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  /* Footer at the very bottom */
+  footer {
+    order: 5;
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  /* Product grid full width */
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  /* Sidebar inputs & links full width */
+  .sidebar input,
+  .brand-list a,
+  .mega-tags span {
+    width: 100%;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+  }
+
+  .mega-tags {
+    margin-top: 10px;
+  }
+
+  .mega-tags span {
+    margin-right: 5px;
+    margin-bottom: 5px;
+    padding: 6px 10px;
+  }
+}
+
+
+/* Default (light theme) */
+.navbar-icons .icon {
+  color: #000;          /* light theme me black */
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.navbar-icons .icon:hover {
+  color: #ffd700;       /* hover color */
+}
+
+/* Dark theme */
+body.dark-theme .navbar-icons .icon {
+  color: #fff;          /* dark theme me white */
+}
+
+
+
+/* Light mode default */
+.navbar-icons .icon {
+  color: #000;  /* black in light mode */
+}
+
+/* Dark mode */
+body.dark .navbar-icons .icon {
+  color: #fff;  /* white in dark mode */
+}
+
+
+.navbar-icons .icon:hover {
+  color: #ffd700; /* hover gold in light */
+}
+
+body.dark .navbar-icons .icon:hover {
+  color: #d4af37; /* gold in dark */
+}
+
+  </style>
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container d-flex justify-content-between align-items-center">
+    <!-- Brand -->
+   <a class="navbar-brand" href="#">
+  <i class="fa-solid fa-camera"></i> <span class="brand-text">MOMENTS</span>
+</a>
+
+
+    <!-- Menu -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav gap-3">
+             <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="shopall.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="contactus.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Icons -->
+   <div class="navbar-icons">
+  <button class="theme-toggle" id="themeToggle">
+    <i class="fa-solid fa-moon icon"></i>
+  </button>
+  <a href="shopingcart.html">
+    <i class="fa-solid fa-cart-shopping icon"></i>
+  </a>
+</div>
+</nav>
+
+<!-- ===== Banner ===== -->
+<section class="page-banner-section">
+  <div class="container d-flex justify-content-between align-items-center">
+    <!-- Text -->
+    <div class="banner-text-content">
+      <h1 class="page-title">Shop Right Sidebar</h1>
+      <p class="breadcrumb-text">
+        <a href="#">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        Shop Right Sidebar
+      </p>
+    </div>
+
+    <!-- Image on the right -->
+    <div class="banner-image-wrap">
+      <img src="assets/images/png 1.png" alt="Digital Camera" class="banner-image">
+    </div>
+  </div>
+</section>
+
+<br><br><br><br>
+<!-- ===== Products Wrapper ===== -->
+
+<div class="container-flex">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Search</h2>
+    <input type="text" placeholder="Search Products">
+
+    <h3>Brands</h3>
+    <div class="brand-list">
+      <a href="#">Nikkon</a>
+      <a href="#">Sumsang</a>
+      <a href="#">Phillips</a>
+      <a href="#">Zeon</a>
+      <a href="#">Panasonic</a>
+      <a href="#">Uawei</a>
+    </div>
+
+    <h3>Mega Sale</h3>
+    <div class="mega-sale">
+      <img src="assets/images/png 3.png" alt="Mega Sale">
+      <div class="mega-tags">
+        <span>DSLR</span>
+        <span>Red</span>
+        <span>Digital</span>
+        <span>Retro</span>
+        <span>Pro</span>
+        <span>ProPlus</span>
+        <span>Zoom</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <div class="main-content">
+
+    <div class="sort-bar">
+      <div>
+        <span>Showing <strong>9 of 72</strong></span>
+      </div>
+      <div class="select">
+      <select id="sortSelect">
+  <option value="trending">Trending items</option>
+  <option value="low-high">Price: Low to High</option>
+  <option value="high-low">Price: High to Low</option>
+  <option value="newest">Newest Arrivals</option>
+</select>
+
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+<div class="product-grid">
+  <a href="single-product-1.html">
+  <div class="product-card" data-price="399.99" >
+    <span class="badge new">New</span>
+    <img src="assets/images/p (2).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Retro ProPlus 300</h6><div class="stars">★★★★☆</div><p class="price">$399.99</p></div>
+  </div>
+  </a>
+  <a href="p3.html">
+  <div class="product-card" data-price="285.99">
+    <span class="badge sale">Sale</span>
+    <img src="assets/images/p (4).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Nikdi DSLR Camera</h6><div class="stars">★★★★★</div><p class="price">$285.99</p></div>
+  </div>
+  </a>
+  <a href="p4.html">
+  <div class="product-card" data-price="299.99">
+    <span class="badge new">New</span>
+    <img src="assets/images/p (10).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Red Digital Camera</h6><div class="stars">★★★★☆</div><p class="price">$299.99</p></div>
+  </div>
+  </a>
+  <a href="p5.html">
+  <div class="product-card" data-price="399.99">
+    <span class="badge sale">Sale</span>
+    <img src="assets/images/p (9).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Zoom Pro 500</h6><div class="stars">★★★★★</div><p class="price">$399.99</p></div>
+  </div>
+  </a>
+  <div class="product-card" data-price="349.99">
+    <span class="badge new">New</span>
+    <img src="assets/images/p (11).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Retro Zoom 100</h6><div class="stars">★★★★☆</div><p class="price">$349.99</p></div>
+  </div>
+  <div class="product-card" data-price="419.99">
+    <span class="badge sale">Sale</span>
+    <img src="assets/images/p (12).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>ProPlus 400 DSLR</h6><div class="stars">★★★★★</div><p class="price">$419.99</p></div>
+  </div>
+  <div class="product-card" data-price="289.99">
+    <span class="badge new">New</span>
+    <img src="assets/images/product (1).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Digital Retro 200</h6><div class="stars">★★★★☆</div><p class="price">$289.99</p></div>
+  </div>
+  <div class="product-card" data-price="359.99">
+    <span class="badge sale">Sale</span>
+    <img src="assets/images/product (2).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>DSLR Red Pro</h6><div class="stars">★★★★★</div><p class="price">$359.99</p></div>
+  </div>
+  <div class="product-card" data-price="399.99">
+    <span class="badge new">New</span>
+    <img src="assets/images/product (3).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Zoom ProPlus 300</h6><div class="stars">★★★★☆</div><p class="price">$399.99</p></div>
+  </div>
+</div>
+
+
+    <!-- Pagination -->
+<div class="pagination">
+  <a href="shop.html" class="active">1</a>
+  <a href="shop2.html">2</a>
+  <a href="shop3.html">3</a>
+  <a href="shop4.html">4</a>
+  <a href="shop2.html">&gt;</a> <!-- Next page -->
+</div>
+
+
+
+</div>
+<!-- ========= newlet========= -->
+
+
+
+<!-- subscribe -->
+
+<section class="subscribe-section text-center py-5">
+  <div class="container subscribe-card p-5">
+    <h2 class="fw-bold mb-2">SUBSCRIBE OUR NEWSLETTER</h2>
+    <p class="mb-4">GET UPDATE FOR NEWS, OFFERS</p>
+    <div class="input-group justify-content-center subscribe-input">
+      <input type="email" id="emailInput" class="form-control" placeholder="Enter your email here">
+      <button class="btn send-btn" id="sendBtn">
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="container mt-5 features">
+    <div class="row text-center g-4">
+      <div class="col-md-3 feature-box">
+        <i class="fa-solid fa-plane-departure feature-icon"></i>
+        <h5>Free home delivery</h5>
+        <p>Provide free home delivery for all products over $100</p>
+      </div>
+      <div class="col-md-3 feature-box">
+        <i class="fa-solid fa-award feature-icon"></i>
+        <h5>Quality Products</h5>
+        <p>We ensure the best product quality, that’s our main goal</p>
+      </div>
+      <div class="col-md-3 feature-box">
+        <i class="fa-solid fa-rotate-left feature-icon"></i>
+        <h5>3 Days Return</h5>
+        <p>Our return policy is simple and easy for everyone</p>
+      </div>
+      <div class="col-md-3 feature-box">
+        <i class="fa-solid fa-headset feature-icon"></i>
+        <h5>Online Support</h5>
+        <p>Provide 24/7 support for any information</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- footer -->
+<!-- footer -->
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>About us</h3>
+      <p>We are three first-semester students from Aptech North Nazimabad, developing this website as part of our academic project. It reflects our dedication to learning, teamwork, and building something meaningful together.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-rss"></i></a>
+        <a href="#"><i class="fab fa-google-plus-g"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Delivery Information</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Return Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>My Account</h3>
+      <ul>
+        <li><a href="#">My Account</a></li>
+        <li><a href="#">Cart</a></li>
+        <li><a href="#">Checkout</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Validation</a></li>
+        <li><a href="#">Wishlist</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Get In Touch</h3>
+      <ul>
+        <li><i class="fas fa-home"></i> 14 Tottenham Road, London, England</li>
+        <li><i class="fas fa-phone"></i> (102) 6666 8888</li>
+        <li><i class="fas fa-envelope"></i> info@demo.com</li>
+        <li><i class="fas fa-fax"></i> (102) 8888 9999</li>
+      </ul>
+
+      <!-- Payment Icons -->
+      <div class="payment-icons">
+        <!-- Visa -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 30" width="45" height="25">
+          <path fill="#1A1F71" d="M0 0h48v30H0z"/>
+          <path fill="#fff" d="M9 21l2.3-12h3.5L12 21H9zm10.2-12c.8 0 1.4.4 1.6 1.2l2.9 10.8h-3.3l-.4-1.8h-3.8l-.4 1.8H12l2.7-10.6c.2-.8.8-1.4 1.6-1.4h2.9zm-.3 3.5l-1.3 5.7h2.7l-1.4-5.7zm6.1-3.5h2.8l1.8 8.6 4.3-8.6h3l-6.5 12H26L24 9zM37 9h3.2l1.8 12H39l-.3-2.4h-3l-.6 2.4H33l3.3-12z"/>
+        </svg>
+
+        <!-- Mastercard -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="45" height="25" viewBox="0 0 48 30">
+          <circle cx="18" cy="15" r="10" fill="#EB001B"/>
+          <circle cx="30" cy="15" r="10" fill="#F79E1B"/>
+          <path d="M24 15a9.9 9.9 0 0 1-2-6 9.9 9.9 0 0 1 2-6 9.9 9.9 0 0 1 2 6 9.9 9.9 0 0 1-2 6z" fill="#FF5F00"/>
+        </svg>
+
+        <!-- PayPal -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="45" height="25" viewBox="0 0 50 50">
+          <path fill="#003087" d="M13.5 38h5l1.2-7h3.8c6 0 10.8-4.7 10.8-10.7 0-4.6-3.6-7.3-8.3-7.3h-10L13.5 38z"/>
+          <path fill="#009CDE" d="M21.3 14h6.5c2.9 0 4.7 1.5 4.7 4.2 0 3.6-2.8 6.3-6.6 6.3h-4.2L21.3 14z"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2023 Memories. Made with ❤️ by <a href="#">Alishba, Misbah and Laiba</a></p>
+  </div>
+</footer>
+
+
+
+
+
+<script defer src="https://use.fontawesome.com/releases/v5.3.1/js/all.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Dark mode toggle -->
+<button id="themeToggle" style="position: fixed; bottom:20px; right:20px; padding:10px; border:none; border-radius:50%; background:#333; color:#fff; cursor:pointer;">🌓</button>
+
+<!-- FontAwesome JS -->
+<script defer src="https://use.fontawesome.com/releases/v5.3.1/js/all.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // const toggleBtn = document.getElementById('themeToggleRight');
+  // toggleBtn.addEventListener('click', () => {
+  //   document.body.classList.toggle('dark');
+  //   const icon = toggleBtn.querySelector('i');
+  //   if(icon.classList.contains('fa-moon')) {
+  //     icon.classList.replace('fa-moon','fa-sun');
+  //   } else {
+  //     icon.classList.replace('fa-sun','fa-moon');
+  //   }
+  // });
+
+  // const toggleBtn2 = document.getElementById('themeToggle');
+  // toggleBtn2.addEventListener('click', () => {
+  //   document.body.classList.toggle('dark');
+  // });
+
+ 
+  // 🌙 Apply saved theme on page load
+  // const navbar = document.querySelector('.navbar');
+  // const toggleIcon = document.querySelector('#themeToggle i');
+
+  // if (localStorage.getItem('theme') === 'dark') {
+  //   document.body.classList.add('dark');
+  //   if(navbar) navbar.classList.add('dark');
+  //   if(toggleIcon) toggleIcon.classList.replace('fa-moon', 'fa-sun');
+  // }
+
+
+  // subscribe
+  // ===== ENTER key trigger send =====
+  const emailInput = document.getElementById("emailInput");
+  const sendBtn = document.getElementById("sendBtn");
+
+  emailInput.addEventListener("keypress", (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      sendBtn.click();
+    }
+  });
+
+  sendBtn.addEventListener("click", () => {
+    const email = emailInput.value.trim();
+    if (email) {
+      alert(`Thanks for subscribing, ${email}!`);
+      emailInput.value = "";
+    } else {
+      alert("Please enter a valid email.");
+    }
+  });
+
+
+
+
+
+
+
+const sortSelect = document.getElementById('sortSelect');
+const productGrid = document.querySelector('.product-grid');
+
+sortSelect.addEventListener('change', () => {
+  const products = Array.from(productGrid.querySelectorAll('.product-card'));
+
+  let sortedProducts = [...products]; // copy
+
+  switch(sortSelect.value) {
+    case 'low-high':
+      sortedProducts.sort((a, b) => parseFloat(a.dataset.price) - parseFloat(b.dataset.price));
+      break;
+    case 'high-low':
+      sortedProducts.sort((a, b) => parseFloat(b.dataset.price) - parseFloat(a.dataset.price));
+      break;
+    case 'trending':
+      // Keep original order (no sort)
+      sortedProducts = products;
+      break;
+    case 'newest':
+      // Assuming newest products are at the end
+      sortedProducts.reverse();
+      break;
+  }
+
+  // Clear grid and append sorted products
+  productGrid.innerHTML = '';
+  sortedProducts.forEach(prod => productGrid.appendChild(prod));
+});
+
+
+
+
+
+
+
+
+// Get all add-to-cart buttons
+const addToCartBtns = document.querySelectorAll('.add-to-cart');
+
+addToCartBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const name = btn.dataset.name;
+    const price = parseFloat(btn.dataset.price);
+
+    // Get current cart from localStorage or create new
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+    // Add product to cart
+    cart.push({name, price, quantity: 1});
+
+    // Save cart back
+    localStorage.setItem('cart', JSON.stringify(cart));
+
+    alert(`${name} added to cart!`);
+
+    // Redirect to cart page
+    window.location.href = 'cart.html';
+  });
+});
+
+
+
+
+ // 🌙 THEME TOGGLE
+    const toggleBtn = document.getElementById('themeToggle');
+    const navbar = document.querySelector('.navbar');
+    const icon = toggleBtn?.querySelector('i');
+  
+    // Apply saved theme
+    if (localStorage.getItem('theme') === 'dark') {
+      document.body.classList.add('dark');
+      navbar?.classList.add('dark');
+      icon?.classList.replace('fa-moon', 'fa-sun');
+    }
+  
+    toggleBtn?.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      navbar?.classList.toggle('dark');
+      const dark = document.body.classList.contains('dark');
+      localStorage.setItem('theme', dark ? 'dark' : 'light');
+      if (icon) icon.classList.toggle('fa-sun'), icon.classList.toggle('fa-moon');
+      applySidebarTheme();
+    });
+  
+
+
+// har product k liye
+  const productCards = document.querySelectorAll('.product-card');
+
+productCards.forEach(card => {
+  const name = card.querySelector('.product-name').innerText;
+  const price = parseFloat(card.querySelector('.product-price').innerText);
+
+  const cartBtn = card.querySelector('.fa-cart-plus');
+
+  // Add click listener
+  cartBtn.addEventListener('click', () => {
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+    cart.push({name, price, quantity: 1});
+    localStorage.setItem('cart', JSON.stringify(cart));
+    alert(`${name} added to cart!`);
+    window.location.href = 'cart.html';
+  });
+});
+
+
+
+document.querySelectorAll('.fa-cart-plus').forEach(button => {
+  button.addEventListener('click', () => {
+    const productCard = button.closest('.product-card');
+    const name = productCard.querySelector('.product-name').innerText;
+    const price = parseFloat(productCard.querySelector('.product-price').innerText.replace('$',''));
+    const image = productCard.querySelector('img').src;
+
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const existing = cart.find(item => item.name === name);
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      cart.push({ name, price, image, qty: 1 });
+    }
+
+    localStorage.setItem('cart', JSON.stringify(cart));
+    window.location.href = "cart.html"; // cart page pe redirect
+  });
+});
+
+</script>
+</body>
+</html>

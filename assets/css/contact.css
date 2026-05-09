@@ -1,0 +1,160 @@
+/* ==========================================================================
+   CONTACT STYLES (Contact Page Specific)
+   ========================================================================== */
+
+/* ===== Banner ===== */
+.page-banner-section {
+  height: 300px;
+  margin-top: 70px;
+  overflow: hidden;
+  position: relative;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.5s;
+}
+
+body.dark .page-banner-section {
+  background: #1e1e1e;
+}
+
+.page-title {
+  font-family: "Cinzel Decorative", cursive;
+  font-weight: 700;
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+/* ===== Contact Section ===== */
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 50px;
+  padding: 80px 100px;
+}
+
+.contact-info {
+  background: #f6f6f6;
+  padding: 50px;
+  border-radius: 10px;
+}
+
+body.dark .contact-info {
+  background: #222;
+  color: #ddd;
+}
+
+.contact-info h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.contact-info p {
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.contact-info hr {
+  border: none;
+  border-top: 1px dotted #888;
+  margin: 25px 0;
+}
+
+.contact-form h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.contact-form p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+body.dark .contact-form p, body.dark .contact-form h2 {
+  color: #fff;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 15px 20px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s ease;
+  background: #fff;
+}
+
+body.dark input, body.dark textarea {
+  background: #333;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+input:focus, textarea:focus {
+  border-color: #d4af37;
+}
+
+textarea {
+  height: 150px;
+  border-radius: 15px;
+  resize: none;
+}
+
+.submit-btn {
+  align-self: flex-start;
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+body.dark .submit-btn {
+  background: #d4af37;
+  color: #111;
+}
+
+.submit-btn:hover {
+  background: #333;
+}
+
+body.dark .submit-btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* Responsive Contact */
+@media (max-width: 992px) {
+  .contact-section {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-form { order: 1; }
+  .contact-info { order: 2; padding: 30px; }
+  .input-row { flex-direction: column; }
+  .page-banner-section { height: 180px; }
+  .page-title { font-size: 2rem; }
+}

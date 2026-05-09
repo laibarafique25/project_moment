@@ -1,0 +1,108 @@
+/* ==========================================================================
+   CHECKOUT STYLES (Checkout Page Specific)
+   ========================================================================== */
+
+.nav-spacer { height: 88px; }
+
+/* Checkout container */
+.checkout-wrap {
+  max-width: 1200px;
+  margin: 18px auto;
+  padding: 0 16px;
+}
+
+.checkout-card {
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+  background: #fff;
+}
+
+.card-sidebar {
+  background: #efefef;
+  border-radius: 6px;
+}
+
+.payment-box {
+  background: #efefef;
+  border-radius: 6px;
+}
+
+body.dark .card-sidebar,
+body.dark .payment-box,
+body.dark .checkout-card {
+  background: #1b1c1d !important;
+  color: #e9eef2;
+}
+
+/* Titles */
+.billing-title {
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+/* Inputs */
+.form-control, .form-select {
+  border-radius: 30px;
+  padding: 12px 16px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: none;
+}
+
+body.dark .form-control,
+body.dark .form-select {
+  background: #333;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+.form-label {
+  font-size: 0.9rem;
+  color: #777;
+  font-weight: 600;
+}
+
+.form-control::placeholder {
+  color: #bdbdbd;
+}
+
+/* Cart lines */
+#cartList .cart-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+body.dark #cartList .cart-line {
+  border-color: rgba(255, 255, 255, 0.03);
+}
+
+#cartList .cart-line small {
+  color: #666;
+}
+
+/* Buttons */
+.btn-place {
+  background: #0b0b0b;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 24px;
+  border: 0;
+  cursor: pointer;
+}
+
+.btn-place:hover {
+  opacity: 0.95;
+}
+
+/* Responsive tweaks */
+@media (max-width: 991px) {
+  .nav-spacer { height: 76px; }
+  .checkout-wrap { padding-left: 10px; padding-right: 10px; }
+}
+
+@media (max-width: 575px) {
+  .form-control, .form-select { padding: 10px; }
+  .billing-title { font-size: 18px; }
+}

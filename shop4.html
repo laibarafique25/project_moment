@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP PAGE 4</title>
+<link rel="icon" type="image/png" href="assets/icons/fa545a8df0cb92502e77c02059a667a8-removebg-preview.png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/shop.css" />
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container d-flex justify-content-between align-items-center">
+    <!-- Brand -->
+   <a class="navbar-brand" href="#">
+  <i class="fa-solid fa-camera"></i> <span class="brand-text">MOMENTS</span>
+</a>
+
+
+    <!-- Menu -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav gap-3">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="shopall.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="contactus.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Icons -->
+    <div class="navbar-icons">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <button id="themeToggleRight" class="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== Banner ===== -->
+<section class="page-banner-section">
+  <div class="container d-flex justify-content-between align-items-center">
+    <!-- Text -->
+    <div class="banner-text-content">
+      <h1 class="page-title">Shop Right Sidebar</h1>
+      <p class="breadcrumb-text">
+        <a href="#">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        Shop Right Sidebar
+      </p>
+    </div>
+
+    <!-- Image on the right -->
+    <div class="banner-image-wrap">
+      <img src="assets/images/png 1.png" alt="Digital Camera" class="banner-image">
+    </div>
+  </div>
+</section>
+
+<br><br><br><br>
+<!-- ===== Products Wrapper ===== -->
+
+<div class="container-flex">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Search</h2>
+    <input type="text" placeholder="Search Products">
+
+    <h3>Brands</h3>
+    <div class="brand-list">
+      <a href="#">Nikkon</a>
+      <a href="#">Sumsang</a>
+      <a href="#">Phillips</a>
+      <a href="#">Zeon</a>
+      <a href="#">Panasonic</a>
+      <a href="#">Uawei</a>
+    </div>
+
+    <h3>Mega Sale</h3>
+    <div class="mega-sale">
+      <img src="assets/images/png 3.png" alt="Mega Sale">
+      <div class="mega-tags">
+        <span>DSLR</span>
+        <span>Red</span>
+        <span>Digital</span>
+        <span>Retro</span>
+        <span>Pro</span>
+        <span>ProPlus</span>
+        <span>Zoom</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <div class="main-content">
+
+    <div class="sort-bar">
+      <div>
+        <span>Showing <strong>9 of 72</strong></span>
+      </div>
+      <div class="select">
+      <select id="sortSelect">
+  <option value="trending">Trending items</option>
+  <option value="low-high">Price: Low to High</option>
+  <option value="high-low">Price: High to Low</option>
+  <option value="newest">Newest Arrivals</option>
+</select>
+
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+<div class="product-grid">
+  <div class="product-card" data-price="399.99">
+    <span class="badge new">New</span>
+    <img src="assets/images/product (2).jpeg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Retro ProPlus 300</h6><div class="stars">★★★★☆</div><p class="price">$399.99</p></div>
+  </div>
+  <div class="product-card" data-price="285.99">
+    <span class="badge sale">Sale</span>
+    <img src="assets/images/product (4).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Nikdi DSLR Camera</h6><div class="stars">★★★★★</div><p class="price">$285.99</p></div>
+  </div>
+  <div class="product-card" data-price="299.99">
+    <span class="badge new">New</span>
+    <img src="assets/images/product (6).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Red Digital Camera</h6><div class="stars">★★★★☆</div><p class="price">$299.99</p></div>
+  </div>
+  <div class="product-card" data-price="399.99">
+    <span class="badge sale">Sale</span>
+    <img src="assets/images/product (13).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Zoom Pro 500</h6><div class="stars">★★★★★</div><p class="price">$399.99</p></div>
+  </div>
+  <div class="product-card" data-price="349.99">
+    <span class="badge new">New</span>
+    <img src="assets/images/product (8).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Retro Zoom 100</h6><div class="stars">★★★★☆</div><p class="price">$349.99</p></div>
+  </div>
+  <div class="product-card" data-price="419.99">
+    <span class="badge sale">Sale</span>
+    <img src="assets/images/product (15).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>ProPlus 400 DSLR</h6><div class="stars">★★★★★</div><p class="price">$419.99</p></div>
+  </div>
+  <div class="product-card" data-price="289.99">
+    <span class="badge new">New</span>
+    <img src="assets/images/product (16).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Digital Retro 200</h6><div class="stars">★★★★☆</div><p class="price">$289.99</p></div>
+  </div>
+  <div class="product-card" data-price="359.99">
+    <span class="badge sale">Sale</span>
+    <img src="assets/images/product (2).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>DSLR Red Pro</h6><div class="stars">★★★★★</div><p class="price">$359.99</p></div>
+  </div>
+  <div class="product-card" data-price="399.99">
+    <span class="badge new">New</span>
+    <img src="assets/images/product (6).jpg" alt="Product" class="product-img">
+    <div class="icons"><i class="fa-solid fa-eye"></i><i class="fa-solid fa-cart-plus"></i></div>
+    <div class="product-info"><h6>Zoom ProPlus 300</h6><div class="stars">★★★★☆</div><p class="price">$399.99</p></div>
+  </div>
+</div>
+
+
+    <!-- Pagination -->
+<div class="pagination">
+  <a href="shop.html" >1</a>
+  <a href="shop2.html">2</a>
+  <a href="shop3.html">3</a>
+  <a href="shop4.html"   class="active">4</a>
+  <a href="shop2.html">&gt;</a> <!-- Next page -->
+</div>
+
+
+
+</div>
+<!-- ========= newlet========= -->
+
+
+
+<!-- subscribe -->
+
+<section class="subscribe-section text-center py-5">
+  <div class="container subscribe-card p-5">
+    <h2 class="fw-bold mb-2">SUBSCRIBE OUR NEWSLETTER</h2>
+    <p class="mb-4">GET UPDATE FOR NEWS, OFFERS</p>
+    <div class="input-group justify-content-center subscribe-input">
+      <input type="email" id="emailInput" class="form-control" placeholder="Enter your email here">
+      <button class="btn send-btn" id="sendBtn">
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="container mt-5 features">
+    <div class="row text-center g-4">
+      <div class="col-md-3 feature-box">
+        <i class="fa-solid fa-plane-departure feature-icon"></i>
+        <h5>Free home delivery</h5>
+        <p>Provide free home delivery for all products over $100</p>
+      </div>
+      <div class="col-md-3 feature-box">
+        <i class="fa-solid fa-award feature-icon"></i>
+        <h5>Quality Products</h5>
+        <p>We ensure the best product quality, that’s our main goal</p>
+      </div>
+      <div class="col-md-3 feature-box">
+        <i class="fa-solid fa-rotate-left feature-icon"></i>
+        <h5>3 Days Return</h5>
+        <p>Our return policy is simple and easy for everyone</p>
+      </div>
+      <div class="col-md-3 feature-box">
+        <i class="fa-solid fa-headset feature-icon"></i>
+        <h5>Online Support</h5>
+        <p>Provide 24/7 support for any information</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- footer -->
+<!-- footer -->
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>About us</h3>
+      <p>We are three first-semester students from Aptech North Nazimabad, developing this website as part of our academic project. It reflects our dedication to learning, teamwork, and building something meaningful together.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-rss"></i></a>
+        <a href="#"><i class="fab fa-google-plus-g"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Delivery Information</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Return Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>My Account</h3>
+      <ul>
+        <li><a href="#">My Account</a></li>
+        <li><a href="#">Cart</a></li>
+        <li><a href="#">Checkout</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Validation</a></li>
+        <li><a href="#">Wishlist</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Get In Touch</h3>
+      <ul>
+        <li><i class="fas fa-home"></i> 14 Tottenham Road, London, England</li>
+        <li><i class="fas fa-phone"></i> (102) 6666 8888</li>
+        <li><i class="fas fa-envelope"></i> info@demo.com</li>
+        <li><i class="fas fa-fax"></i> (102) 8888 9999</li>
+      </ul>
+
+      <!-- Payment Icons -->
+      <div class="payment-icons">
+        <!-- Visa -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 30" width="45" height="25">
+          <path fill="#1A1F71" d="M0 0h48v30H0z"/>
+          <path fill="#fff" d="M9 21l2.3-12h3.5L12 21H9zm10.2-12c.8 0 1.4.4 1.6 1.2l2.9 10.8h-3.3l-.4-1.8h-3.8l-.4 1.8H12l2.7-10.6c.2-.8.8-1.4 1.6-1.4h2.9zm-.3 3.5l-1.3 5.7h2.7l-1.4-5.7zm6.1-3.5h2.8l1.8 8.6 4.3-8.6h3l-6.5 12H26L24 9zM37 9h3.2l1.8 12H39l-.3-2.4h-3l-.6 2.4H33l3.3-12z"/>
+        </svg>
+
+        <!-- Mastercard -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="45" height="25" viewBox="0 0 48 30">
+          <circle cx="18" cy="15" r="10" fill="#EB001B"/>
+          <circle cx="30" cy="15" r="10" fill="#F79E1B"/>
+          <path d="M24 15a9.9 9.9 0 0 1-2-6 9.9 9.9 0 0 1 2-6 9.9 9.9 0 0 1 2 6 9.9 9.9 0 0 1-2 6z" fill="#FF5F00"/>
+        </svg>
+
+        <!-- PayPal -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="45" height="25" viewBox="0 0 50 50">
+          <path fill="#003087" d="M13.5 38h5l1.2-7h3.8c6 0 10.8-4.7 10.8-10.7 0-4.6-3.6-7.3-8.3-7.3h-10L13.5 38z"/>
+          <path fill="#009CDE" d="M21.3 14h6.5c2.9 0 4.7 1.5 4.7 4.2 0 3.6-2.8 6.3-6.6 6.3h-4.2L21.3 14z"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2023 Memories. Made with ❤️ by <a href="#">Alishba, Misbah and Laiba</a></p>
+  </div>
+</footer>
+
+
+
+
+
+<script defer src="https://use.fontawesome.com/releases/v5.3.1/js/all.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Dark mode toggle -->
+<button id="themeToggle" style="position: fixed; bottom:20px; right:20px; padding:10px; border:none; border-radius:50%; background:#333; color:#fff; cursor:pointer;">🌓</button>
+
+<!-- FontAwesome JS -->
+<script defer src="https://use.fontawesome.com/releases/v5.3.1/js/all.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/global.js"></script>
+  <script src="assets/js/cart-logic.js"></script>
+</body>
+</html>
